@@ -1,0 +1,35 @@
+.semaforo{
+    width: 200px;
+    background-color: #333;
+padding: 20px;
+border-radius: 10px;
+text-align: center;
+margin: 100px auto;
+}
+.container{
+    background-color: rgb(226, 23, 23);
+    padding: 30px;
+    border-radius:15px;
+    max-width:800px;
+    margin-left:auto;
+    margin-right: auto;
+}
+
+.circulo{
+    width: 200px;
+    height: 200px;
+    background-color: grey;
+    border-radius: 100%;
+    margin-bottom: 20px;
+}
+
+button{background-color: #111111;
+    color: #f8f9fa;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    margin: 5px;
+    margin-top: 10px;}
+
